@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TowerGuard 3D — 5G Afet Dayanıklılık ve 3B Görüş Hattı Dijital İkizi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner">
+    <span class="pill">ÇEVRİMDIŞI DEMO</span>
+    <strong>ÖRNEK / SENTETİK 5G ŞEBEKE VERİSİ:</strong> Gerçek operatör baz istasyonu konumu veya ticari sır içermez.
+  </div>
+  <header class="topbar">
+    <div>
+      <h1>TowerGuard 3D <span>5G/6G Afet Dayanıklılık &amp; 3B Fresnel Dijital İkizi</span></h1>
+      <p>İTÜ Geomatik Mühendisliği • LiDAR/DSM Görüş Hattı + Sentinel-1 InSAR Zemin Deformasyonu + 72 Saat Enerji Otonomisi</p>
+    </div>
+    <div class="controls">
+      <label>Güçlendirme Bütçesi: <strong id="b-lbl">18,0 M TL</strong>
+        <input type="range" id="budget" min="4" max="32" step="1" value="18" />
+      </label>
+      <label>Sismik / Yağış Stresi
+        <select id="stress">
+          <option value="1.0,25">Standart Senaryo (PGA x1.0, 25 mm/sa)</option>
+          <option value="1.35,65">Deprem + Şiddetli Sağanak (PGA x1.35, 65 mm/sa)</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi"><span>Seçilen Yatırım (CAPEX)</span><strong id="k-capex">-</strong><small id="k-sites">-</small></div>
+    <div class="kpi"><span>Kesintisiz Kapsanan Nüfus</span><strong class="cyan" id="k-pop">-</strong><small>Afet anında korunan abone erişimi</small></div>
+    <div class="kpi"><span>Şebeke Link Erişilebilirliği</span><strong class="emerald" id="k-avail">-</strong><small>3B Fresnel &amp; NTN iyileştirme sonrası</small></div>
+    <div class="kpi"><span>72 Saat Enerji Hedefi</span><strong class="amber">Mini-GES + LiFePO4</strong><small>Şebeke kesintisi otonomi standardı</small></div>
+  </section>
+
+  <main class="grid">
+    <section class="panel">
+      <h2>2.5B 5G Backhaul &amp; Çoklu Afet Topoloji Haritası (Sentetik 12 Kule)</h2>
+      <div class="legend">
+        <span><i style="background:#ef4444"></i>Acil Zemin + NTN Uydu</span>
+        <span><i style="background:#f59e0b"></i>3B Fresnel / Röle</span>
+        <span><i style="background:#38bdf8"></i>72s Mini-GES + Batarya</span>
+        <span><i style="background:#10b981"></i>Dayanıklı / Nominal</span>
+      </div>
+      <svg id="map" viewBox="0 0 800 430"></svg>
+    </section>
+    <aside class="panel">
+      <span class="code" id="i-id">SYN-TWR-01</span>
+      <h2 id="i-name">-</h2>
+      <div class="action-tag" id="i-act">-</div>
+      <p class="reason" id="i-reason">-</p>
+      <div class="stats">
+        <div><span>Frekans / Mesafe</span><strong id="s-freq">-</strong></div>
+        <div><span>1. Fresnel Açıklığı</span><strong id="s-fres">-</strong></div>
+        <div><span>InSAR Deformasyon</span><strong id="s-insar">-</strong></div>
+        <div><span>Vs30 / Taşkın İndeksi</span><strong id="s-soil">-</strong></div>
+        <div><span>Enerji Otonomisi</span><strong id="s-auto">-</strong></div>
+        <div><span>Müdahale Maliyeti</span><strong id="s-cost">-</strong></div>
+      </div>
+      <h3>Açıklanabilir Yapay Zekâ (XAI) Risk Katkısı</h3>
+      <div id="xai"></div>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

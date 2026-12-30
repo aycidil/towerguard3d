@@ -1,0 +1,13 @@
+tower_id,name,recommended_action,priority_risk_score,in_selected_plan,intervention_capex_tl,fresnel_clearance_pct,multi_hazard_index,autonomy_hours,connected_pop
+SYN-TWR-08,Örnek Dolgu Zemin Sahil İstasyonu (Sentetik),CRITICAL_RETROFIT_NTN,60.3,True,4850000.0,79.0,0.767,36.1,33500
+SYN-TWR-02,Örnek Dere Yatağı Lojistik İstasyon (Sentetik),CRITICAL_RETROFIT_NTN,55.1,True,4850000.0,82.0,0.648,35.3,31000
+SYN-TWR-01,Örnek Kuzey Yamaç 5G Ana Kule (Sentetik),SOLAR_BATTERY_UPGRADE,40.8,True,3070000.0,86.0,0.553,34.8,28500
+SYN-TWR-06,Örnek Orman Sınırı Koridor Rölesi (Sentetik),LOS_RELAY_OPTIMIZATION,40.0,False,2400000.0,49.0,0.277,73.6,15500
+SYN-TWR-03,Örnek Yüksek Plaza Çatı mmWave (Sentetik),LOS_RELAY_OPTIMIZATION,34.1,False,2400000.0,54.0,0.136,60.5,24000
+SYN-TWR-05,Örnek Hastane Acil Haberleşme Kulesi (Sentetik),SOLAR_BATTERY_UPGRADE,31.7,True,2847000.0,89.0,0.264,39.8,38000
+SYN-TWR-09,Örnek Yüksek Kule Gölgesi Mikro Hücre (Sentetik),LOS_RELAY_OPTIMIZATION,29.6,False,2400000.0,57.0,0.185,65.0,19200
+SYN-TWR-07,Örnek Doğu Sanayi 5G Özel Ağ Sahası (Sentetik),SOLAR_BATTERY_UPGRADE,27.7,False,2630000.0,84.0,0.277,45.1,29000
+SYN-TWR-10,Örnek Otoyol Kavşağı Ulaşım Kulesi (Sentetik),SOLAR_BATTERY_UPGRADE,27.5,False,2431000.0,88.0,0.277,42.7,26400
+SYN-TWR-04,Örnek Merkez Fiber & Kampüs Hub (Sentetik),RESILIENT_NOMINAL,5.7,False,0.0,95.0,0.103,104.4,45000
+SYN-TWR-11,Örnek Kayalık Tepe Referans İstasyon (Sentetik),RESILIENT_NOMINAL,3.0,False,0.0,94.0,0.082,111.8,21000
+SYN-TWR-12,Örnek Kampüs Güney Yedekli İstasyon (Sentetik),RESILIENT_NOMINAL,2.7,False,0.0,92.0,0.079,116.1,18000
